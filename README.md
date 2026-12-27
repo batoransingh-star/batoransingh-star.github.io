@@ -1,1 +1,0 @@
-# batoransingh-star.github.io
